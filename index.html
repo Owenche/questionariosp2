@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen de JavaScript</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>Examen de JavaScript</h1>
+
+        <form name="examen" onsubmit="return averiguarNota(this);">
+            <div class="question">
+                <p>La estructura <code>a = b ? c : d;</code> es...</p>
+                <label><input type="radio" name="respuesta1" value="mal"> un bucle</label>
+                <label><input type="radio" name="respuesta1" value="mal"> una operación aritmética</label>
+                <label><input type="radio" name="respuesta1" value="bien"> una condición</label>
+            </div>
+
+            <div class="question">
+                <p>El atributo <code>window.status</code> contiene:</p>
+                <label><input type="radio" name="respuesta2" value="bien"> el valor de la barra de Estado</label>
+                <label><input type="radio" name="respuesta2" value="mal"> el valor por defecto de la barra de estado</label>
+                <label><input type="radio" name="respuesta2" value="mal"> ciertas características de la ventana</label>
+            </div>
+
+            <div class="question">
+                <p>El evento <i>load</i> ocurre:</p>
+                <label><input type="radio" name="respuesta3" value="bien"> cuando termina de cargarse una página</label>
+                <label><input type="radio" name="respuesta3" value="mal"> cuando termina de cargarse un gráfico</label>
+                <label><input type="radio" name="respuesta3" value="mal"> cuando empieza a cargarse una página</label>
+            </div>
+
+            <div class="question">
+                <p>¿Qué <i>array</i> contiene los gráficos de una página?</p>
+                <label><input type="radio" name="respuesta4" value="mal"> document.graphics</label>
+                <label><input type="radio" name="respuesta4" value="bien"> document.images</label>
+                <label><input type="radio" name="respuesta4" value="mal"> no hay ninguno</label>
+            </div>
+
+            <div class="question">
+                <p>El método <code>alert</code> sirve para:</p>
+                <label><input type="radio" name="respuesta5" value="mal"> hacer sonar un pitido de alarma</label>
+                <label><input type="radio" name="respuesta5" value="bien"> lanzar una ventana con información</label>
+                <label><input type="radio" name="respuesta5" value="mal"> decirle al navegador que hay un problema con el código</label>
+            </div>
+
+            <div class="submit-wrapper">
+                <input type="submit" value="Quiero saber mi nota">
+            </div>
+        </form>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
